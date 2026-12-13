@@ -1,0 +1,270 @@
+//+ Name: Rock organ emulation
+//+ Date: 2019-07-15
+//+ URL: http://freepats.zenvoid.org/Organ/electric-organ.html
+
+// Created with setBfree by Strix Soundfont Team for Freepats. Modified by
+// Roberto <roberto@zenvoid.org>. Published under the terms of the Creative
+// Commons CC0 public domain dedication.
+
+<group>
+ampeg_release=0.7
+loop_mode=loop_continuous
+ampeg_attack=0.001
+fil_type=lpf_2p
+cutoff=19913
+
+<region>
+sample=samples/C2R.wav
+lokey=G1 hikey=Db2
+pitch_keycenter=C2
+pan=100
+loop_start=69336
+loop_end=306061
+
+<region>
+sample=samples/C2L.wav
+lokey=G1 hikey=Db2
+pitch_keycenter=C2
+pan=-100
+loop_start=54485
+loop_end=306061
+
+<region>
+sample=samples/E2R.wav
+lokey=D2 hikey=F2
+pitch_keycenter=E2
+pan=100
+loop_start=141364
+loop_end=281595
+
+<region>
+sample=samples/E2L.wav
+lokey=D2 hikey=F2
+pitch_keycenter=E2
+pan=-100
+loop_start=140822
+loop_end=281595
+
+<region>
+sample=samples/G#2R.wav
+lokey=Gb2 hikey=A2
+pitch_keycenter=G#2
+pan=100
+loop_start=26996
+loop_end=219056
+
+<region>
+sample=samples/G#2L.wav
+lokey=Gb2 hikey=A2
+pitch_keycenter=G#2
+pan=-100
+loop_start=48673
+loop_end=219056
+
+<region>
+sample=samples/C3R.wav
+lokey=Bb2 hikey=Db3
+pitch_keycenter=C3
+pan=100
+loop_start=30656
+loop_end=223032
+
+<region>
+sample=samples/C3L.wav
+lokey=Bb2 hikey=Db3
+pitch_keycenter=C3
+pan=-100
+loop_start=57829
+loop_end=223032
+
+<region>
+sample=samples/E3R.wav
+lokey=D3 hikey=F3
+pitch_keycenter=E3
+pan=100
+loop_start=55729
+loop_end=196502
+
+<region>
+sample=samples/E3L.wav
+lokey=D3 hikey=F3
+pitch_keycenter=E3
+pan=-100
+loop_start=56784
+loop_end=196502
+
+<region>
+sample=samples/G3R.wav
+lokey=Gb3 hikey=A3
+pitch_keycenter=G3
+pan=100
+loop_start=86829
+loop_end=235337
+
+<region>
+sample=samples/G3L.wav
+lokey=Gb3 hikey=A3
+pitch_keycenter=G3
+pan=-100
+loop_start=117016
+loop_end=235337
+
+<region>
+sample=samples/C4R.wav
+lokey=Bb3 hikey=Db4
+pitch_keycenter=C4
+pan=100
+loop_start=105626
+loop_end=238485
+
+<region>
+sample=samples/C4L.wav
+lokey=Bb3 hikey=Db4
+pitch_keycenter=C4
+pan=-100
+loop_start=97859
+loop_end=238485
+
+<region>
+sample=samples/E4R.wav
+lokey=D4 hikey=Gb4
+pitch_keycenter=E4
+pan=100
+loop_start=113473
+loop_end=238456
+
+<region>
+sample=samples/E4L.wav
+lokey=D4 hikey=Gb4
+pitch_keycenter=E4
+pan=-100
+loop_start=75731
+loop_end=238456
+
+<region>
+sample=samples/G#4R.wav
+lokey=G4 hikey=Bb4
+pitch_keycenter=G#4
+pan=100
+loop_start=71784
+loop_end=228204
+
+<region>
+sample=samples/G#4L.wav
+lokey=G4 hikey=Bb4
+pitch_keycenter=G#4
+pan=-100
+loop_start=146830
+loop_end=228204
+
+<region>
+sample=samples/C5R.wav
+lokey=B4 hikey=Db5
+pitch_keycenter=C5
+pan=100
+loop_start=76683
+loop_end=164701
+
+<region>
+sample=samples/C5L.wav
+lokey=B4 hikey=Db5
+pitch_keycenter=C5
+pan=-100
+loop_start=106370
+loop_end=164701
+
+<region>
+sample=samples/E5R.wav
+lokey=D5 hikey=Gb5
+pitch_keycenter=E5
+pan=100
+loop_start=57917
+loop_end=189309
+
+<region>
+sample=samples/E5L.wav
+lokey=D5 hikey=Gb5
+pitch_keycenter=E5
+pan=-100
+loop_start=108070
+loop_end=189309
+
+<region>
+sample=samples/G#5R.wav
+lokey=G5 hikey=Bb5
+pitch_keycenter=G#5
+pan=100
+loop_start=106155
+loop_end=174939
+
+<region>
+sample=samples/G#5L.wav
+lokey=G5 hikey=Bb5
+pitch_keycenter=G#5
+pan=-100
+loop_start=49907
+loop_end=174939
+
+<region>
+sample=samples/C6R.wav
+lokey=B5 hikey=Db6
+pitch_keycenter=C6
+pan=100
+loop_start=117164
+loop_end=198360
+
+<region>
+sample=samples/C6L.wav
+lokey=B5 hikey=Db6
+pitch_keycenter=C6
+pan=-100
+loop_start=117174
+loop_end=198360
+
+<region>
+sample=samples/E6R.wav
+lokey=D6 hikey=F6
+pitch_keycenter=E6
+pan=100
+loop_start=57548
+loop_end=145062
+
+<region>
+sample=samples/E6L.wav
+lokey=D6 hikey=F6
+pitch_keycenter=E6
+pan=-100
+loop_start=38814
+loop_end=145062
+
+<region>
+sample=samples/G#6R.wav
+lokey=Gb6 hikey=Bb6
+pitch_keycenter=G#6
+pan=100
+loop_start=26415
+loop_end=188894
+
+<region>
+sample=samples/G#6L.wav
+lokey=Gb6 hikey=Bb6
+pitch_keycenter=G#6
+pan=-100
+loop_start=95199
+loop_end=188894
+
+<region>
+sample=samples/C7R.wav
+lokey=B6 hikey=C8
+pitch_keycenter=C7
+pan=100
+loop_start=45460
+loop_end=176704
+
+<region>
+sample=samples/C7L.wav
+lokey=B6 hikey=C8
+pitch_keycenter=C7
+pan=-100
+loop_start=89192
+loop_end=176704
