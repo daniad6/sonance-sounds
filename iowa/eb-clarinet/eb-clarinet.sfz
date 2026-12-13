@@ -1,0 +1,48 @@
+// E-flat Clarinet, played fortissimo; softer velocities close a low-pass filter
+// From the University of Iowa Musical Instrument Samples (theremin.music.uiowa.edu), which "may be
+// downloaded and used for any projects, without restrictions". Cut into one trimmed sample per note,
+// tuned and, for held notes, looped over the steady part (the loop's end is crossfaded from before
+// its start in the file) by Sonance's iowa.py; the recordings are otherwise unchanged.
+<global>
+ampeg_attack=0.005 ampeg_release=0.15
+fil_type=lpf_2p cutoff=1200 fil_veltrack=4800
+<group>
+<region> sample=samples/G3.flac pitch_keycenter=55 lokey=55 hikey=55 tune=13 loop_mode=loop_continuous loop_start=30040 loop_end=80261
+<region> sample=samples/Ab3.flac pitch_keycenter=56 lokey=56 hikey=56 tune=19 loop_mode=loop_continuous loop_start=30710 loop_end=80261
+<region> sample=samples/A3.flac pitch_keycenter=57 lokey=57 hikey=57 tune=10 loop_mode=loop_continuous loop_start=30719 loop_end=82466
+<region> sample=samples/Bb3.flac pitch_keycenter=58 lokey=58 hikey=58 tune=12 loop_mode=loop_continuous loop_start=17282 loop_end=75851
+<region> sample=samples/B3.flac pitch_keycenter=59 lokey=59 hikey=59 tune=8 loop_mode=loop_continuous loop_start=30692 loop_end=80261
+<region> sample=samples/C4.flac pitch_keycenter=60 lokey=60 hikey=60 tune=9 loop_mode=loop_continuous loop_start=23164 loop_end=78056
+<region> sample=samples/Db4.flac pitch_keycenter=61 lokey=61 hikey=61 tune=7 loop_mode=loop_continuous loop_start=19029 loop_end=75851
+<region> sample=samples/D4.flac pitch_keycenter=62 lokey=62 hikey=62 loop_mode=loop_continuous loop_start=29483 loop_end=78056
+<region> sample=samples/Eb4.flac pitch_keycenter=63 lokey=63 hikey=63 loop_mode=loop_continuous loop_start=30109 loop_end=73646
+<region> sample=samples/E4.flac pitch_keycenter=64 lokey=64 hikey=64 tune=8 loop_mode=loop_continuous loop_start=25373 loop_end=80261
+<region> sample=samples/F4.flac pitch_keycenter=65 lokey=65 hikey=65 tune=13 loop_mode=loop_continuous loop_start=23366 loop_end=78056
+<region> sample=samples/Gb4.flac pitch_keycenter=66 lokey=66 hikey=66 tune=28 loop_mode=loop_continuous loop_start=17289 loop_end=82466
+<region> sample=samples/G4.flac pitch_keycenter=67 lokey=67 hikey=67 tune=16 loop_mode=loop_continuous loop_start=25691 loop_end=73646
+<region> sample=samples/Ab4.flac pitch_keycenter=68 lokey=68 hikey=68 tune=22 loop_mode=loop_continuous loop_start=26396 loop_end=71441
+<region> sample=samples/A4.flac pitch_keycenter=69 lokey=69 hikey=69 tune=27 loop_mode=loop_continuous loop_start=18433 loop_end=80261
+<region> sample=samples/Bb4.flac pitch_keycenter=70 lokey=70 hikey=70 loop_mode=loop_continuous loop_start=17812 loop_end=75851
+<region> sample=samples/B4.flac pitch_keycenter=71 lokey=71 hikey=71 tune=18 loop_mode=loop_continuous loop_start=37853 loop_end=80261
+<region> sample=samples/C5.flac pitch_keycenter=72 lokey=72 hikey=72 tune=21 loop_mode=loop_continuous loop_start=24560 loop_end=75851
+<region> sample=samples/Db5.flac pitch_keycenter=73 lokey=73 hikey=73 tune=24 loop_mode=loop_continuous loop_start=17043 loop_end=80261
+<region> sample=samples/D5.flac pitch_keycenter=74 lokey=74 hikey=74 tune=4 loop_mode=loop_continuous loop_start=25141 loop_end=75851
+<region> sample=samples/Eb5.flac pitch_keycenter=75 lokey=75 hikey=75 tune=14 loop_mode=loop_continuous loop_start=17856 loop_end=75851
+<region> sample=samples/E5.flac pitch_keycenter=76 lokey=76 hikey=76 tune=12 loop_mode=loop_continuous loop_start=18919 loop_end=75851
+<region> sample=samples/F5.flac pitch_keycenter=77 lokey=77 hikey=77 tune=12 loop_mode=loop_continuous loop_start=17823 loop_end=73646
+<region> sample=samples/Gb5.flac pitch_keycenter=78 lokey=78 hikey=78 tune=24 loop_mode=loop_continuous loop_start=16839 loop_end=75851
+<region> sample=samples/G5.flac pitch_keycenter=79 lokey=79 hikey=79 tune=11 loop_mode=loop_continuous loop_start=24738 loop_end=75851
+<region> sample=samples/Ab5.flac pitch_keycenter=80 lokey=80 hikey=80 tune=10 loop_mode=loop_continuous loop_start=27871 loop_end=78056
+<region> sample=samples/A5.flac pitch_keycenter=81 lokey=81 hikey=81 tune=6 loop_mode=loop_continuous loop_start=38497 loop_end=78056
+<region> sample=samples/Bb5.flac pitch_keycenter=82 lokey=82 hikey=82 tune=9 loop_mode=loop_continuous loop_start=16791 loop_end=71441
+<region> sample=samples/B5.flac pitch_keycenter=83 lokey=83 hikey=83 tune=11 loop_mode=loop_continuous loop_start=17632 loop_end=75851
+<region> sample=samples/C6.flac pitch_keycenter=84 lokey=84 hikey=84 tune=26 loop_mode=loop_continuous loop_start=27594 loop_end=80261
+<region> sample=samples/Db6.flac pitch_keycenter=85 lokey=85 hikey=85 tune=28 loop_mode=loop_continuous loop_start=21612 loop_end=80261
+<region> sample=samples/D6.flac pitch_keycenter=86 lokey=86 hikey=86 tune=18 loop_mode=loop_continuous loop_start=27154 loop_end=71441
+<region> sample=samples/Eb6.flac pitch_keycenter=87 lokey=87 hikey=87 tune=32 loop_mode=loop_continuous loop_start=33290 loop_end=75851
+<region> sample=samples/E6.flac pitch_keycenter=88 lokey=88 hikey=88 tune=31 loop_mode=loop_continuous loop_start=19127 loop_end=73646
+<region> sample=samples/F6.flac pitch_keycenter=89 lokey=89 hikey=89 tune=40 loop_mode=loop_continuous loop_start=36172 loop_end=69236
+<region> sample=samples/Gb6.flac pitch_keycenter=90 lokey=90 hikey=90 tune=37 loop_mode=loop_continuous loop_start=24548 loop_end=78056
+<region> sample=samples/G6.flac pitch_keycenter=91 lokey=91 hikey=91 tune=54 loop_mode=loop_continuous loop_start=30952 loop_end=73646
+<region> sample=samples/Ab6.flac pitch_keycenter=92 lokey=92 hikey=92 tune=55 loop_mode=loop_continuous loop_start=17315 loop_end=73646
+<region> sample=samples/A6.flac pitch_keycenter=93 lokey=93 hikey=93 tune=13 loop_mode=loop_continuous loop_start=37922 loop_end=69236

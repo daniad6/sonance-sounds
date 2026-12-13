@@ -1,0 +1,127 @@
+// Viola, arco, at pp, mf and ff (velocity layers), from the 2012 recordings
+// From the University of Iowa Musical Instrument Samples (theremin.music.uiowa.edu), which "may be
+// downloaded and used for any projects, without restrictions". Cut into one trimmed sample per note,
+// tuned and, for held notes, looped over the steady part (the loop's end is crossfaded from before
+// its start in the file) by Sonance's iowa.py; the recordings are otherwise unchanged.
+<global>
+ampeg_attack=0.01 ampeg_release=0.25 amp_veltrack=40
+<group> lovel=1 hivel=52
+<region> sample=samples/pp-sulC-C3.flac pitch_keycenter=48 lokey=48 hikey=48 tune=3 loop_mode=loop_continuous loop_start=24981 loop_end=73646
+<region> sample=samples/pp-sulC-Cs3.flac pitch_keycenter=49 lokey=49 hikey=49 tune=31 loop_mode=loop_continuous loop_start=36208 loop_end=67031
+<region> sample=samples/pp-sulC-D3.flac pitch_keycenter=50 lokey=50 hikey=50 tune=8 loop_mode=loop_continuous loop_start=53124 loop_end=73646
+<region> sample=samples/pp-sulC-Ds3.flac pitch_keycenter=51 lokey=51 hikey=51 tune=2 loop_mode=loop_continuous loop_start=34511 loop_end=82466
+<region> sample=samples/pp-sulC-E3.flac pitch_keycenter=52 lokey=52 hikey=52 tune=18 loop_mode=loop_continuous loop_start=45050 loop_end=75851
+<region> sample=samples/pp-sulC-F3.flac pitch_keycenter=53 lokey=53 hikey=53 tune=16 loop_mode=loop_continuous loop_start=34147 loop_end=73646
+<region> sample=samples/pp-sulC-Fs3.flac pitch_keycenter=54 lokey=54 hikey=54 tune=10 loop_mode=loop_continuous loop_start=23629 loop_end=78056
+<region> sample=samples/pp-sulG-G3.flac pitch_keycenter=55 lokey=55 hikey=55 tune=3 loop_mode=loop_continuous loop_start=21757 loop_end=56006
+<region> sample=samples/pp-sulG-Gs3.flac pitch_keycenter=56 lokey=56 hikey=56 tune=21 loop_mode=loop_continuous loop_start=31469 loop_end=71441
+<region> sample=samples/pp-sulG-A3.flac pitch_keycenter=57 lokey=57 hikey=57 loop_mode=loop_continuous loop_start=41090 loop_end=84671
+<region> sample=samples/pp-sulG-As3.flac pitch_keycenter=58 lokey=58 hikey=58 tune=-9 loop_mode=loop_continuous loop_start=32287 loop_end=78056
+<region> sample=samples/pp-sulC-B3.flac pitch_keycenter=59 lokey=59 hikey=59 tune=4 loop_mode=loop_continuous loop_start=42445 loop_end=78056
+<region> sample=samples/pp-sulG-C4.flac pitch_keycenter=60 lokey=60 hikey=60 tune=9 loop_mode=loop_continuous loop_start=75542 loop_end=89081
+<region> sample=samples/pp-sulG-Cs4.flac pitch_keycenter=61 lokey=61 hikey=61 tune=24 loop_mode=loop_continuous loop_start=23677 loop_end=84671
+<region> sample=samples/pp-sulG-D4.flac pitch_keycenter=62 lokey=62 hikey=62 tune=6 loop_mode=loop_continuous loop_start=69824 loop_end=104516
+<region> sample=samples/pp-sulG-Ds4.flac pitch_keycenter=63 lokey=63 hikey=63 tune=12 loop_mode=loop_continuous loop_start=38962 loop_end=97901
+<region> sample=samples/pp-sulD-E4.flac pitch_keycenter=64 lokey=64 hikey=64 tune=12 loop_mode=loop_continuous loop_start=42593 loop_end=84671
+<region> sample=samples/pp-sulD-F4.flac pitch_keycenter=65 lokey=65 hikey=65 tune=8 loop_mode=loop_continuous loop_start=38824 loop_end=91286
+<region> sample=samples/pp-sulG-Fs4.flac pitch_keycenter=66 lokey=66 hikey=66 tune=8 loop_mode=loop_continuous loop_start=41723 loop_end=122156
+<region> sample=samples/pp-sulD-G4.flac pitch_keycenter=67 lokey=67 hikey=67 tune=8 loop_mode=loop_continuous loop_start=24486 loop_end=75851
+<region> sample=samples/pp-sulD-Gs4.flac pitch_keycenter=68 lokey=68 hikey=68 tune=12 loop_mode=loop_continuous loop_start=43607 loop_end=95696
+<region> sample=samples/pp-sulG-A4.flac pitch_keycenter=69 lokey=69 hikey=69 tune=2 loop_mode=loop_continuous loop_start=23402 loop_end=91286
+<region> sample=samples/pp-sulD-As4.flac pitch_keycenter=70 lokey=70 hikey=70 tune=2 loop_mode=loop_continuous loop_start=47671 loop_end=95696
+<region> sample=samples/pp-sulD-B4.flac pitch_keycenter=71 lokey=71 hikey=71 tune=11 loop_mode=loop_continuous loop_start=34935 loop_end=86876
+<region> sample=samples/pp-sulD-C5.flac pitch_keycenter=72 lokey=72 hikey=72 tune=-9 loop_mode=loop_continuous loop_start=17044 loop_end=89081
+<region> sample=samples/pp-sulD-Cs5.flac pitch_keycenter=73 lokey=73 hikey=73 tune=11 loop_mode=loop_continuous loop_start=38917 loop_end=122156
+<region> sample=samples/pp-sulD-D5.flac pitch_keycenter=74 lokey=74 hikey=74 tune=2 loop_mode=loop_continuous loop_start=53740 loop_end=69236
+<region> sample=samples/pp-sulD-Ds5.flac pitch_keycenter=75 lokey=75 hikey=75 tune=-10 loop_mode=loop_continuous loop_start=47694 loop_end=108926
+<region> sample=samples/pp-sulD-E5.flac pitch_keycenter=76 lokey=76 hikey=76 tune=8 loop_mode=loop_continuous loop_start=35454 loop_end=91286
+<region> sample=samples/pp-sulD-F5.flac pitch_keycenter=77 lokey=77 hikey=77 tune=18 loop_mode=loop_continuous loop_start=31875 loop_end=93491
+<region> sample=samples/mf-sulG-Fs5.flac pitch_keycenter=78 lokey=78 hikey=78 tune=15 loop_mode=loop_continuous loop_start=74416 loop_end=89081
+<region> sample=samples/pp-sulD-G5.flac pitch_keycenter=79 lokey=79 hikey=79 tune=11 loop_mode=loop_continuous loop_start=41160 loop_end=93491
+<region> sample=samples/pp-sulD-Gs5.flac pitch_keycenter=80 lokey=80 hikey=80 tune=19 loop_mode=loop_continuous loop_start=44848 loop_end=84671
+<region> sample=samples/pp-sulD-A5.flac pitch_keycenter=81 lokey=81 hikey=81 tune=27 loop_mode=loop_continuous loop_start=51724 loop_end=113336
+<region> sample=samples/pp-sulD-As5.flac pitch_keycenter=82 lokey=82 hikey=82 tune=7 loop_mode=loop_continuous loop_start=18576 loop_end=91286
+<region> sample=samples/pp-sulD-B5.flac pitch_keycenter=83 lokey=83 hikey=83 loop_mode=loop_continuous loop_start=66246 loop_end=80261
+<region> sample=samples/mf-sulD-C6.flac pitch_keycenter=84 lokey=84 hikey=84 tune=6 loop_mode=loop_continuous loop_start=31396 loop_end=84671
+<region> sample=samples/mf-sulD-Cs6.flac pitch_keycenter=85 lokey=85 hikey=85 tune=-15 loop_mode=loop_continuous loop_start=42346 loop_end=100106
+<region> sample=samples/pp-sulD-D6.flac pitch_keycenter=86 lokey=86 hikey=86 tune=-11 loop_mode=loop_continuous loop_start=33485 loop_end=84671
+<group> lovel=53 hivel=96
+<region> sample=samples/mf-sulC-C3.flac pitch_keycenter=48 lokey=48 hikey=48 tune=4 loop_mode=loop_continuous loop_start=32247 loop_end=62621
+<region> sample=samples/mf-sulC-Cs3.flac pitch_keycenter=49 lokey=49 hikey=49 tune=23 loop_mode=loop_continuous loop_start=32471 loop_end=69236
+<region> sample=samples/mf-sulC-D3.flac pitch_keycenter=50 lokey=50 hikey=50 tune=31 loop_mode=loop_continuous loop_start=30004 loop_end=75851
+<region> sample=samples/ff-sulC-Ds3.flac pitch_keycenter=51 lokey=51 hikey=51 tune=19 loop_mode=loop_continuous loop_start=36474 loop_end=75851
+<region> sample=samples/mf-sulC-E3.flac pitch_keycenter=52 lokey=52 hikey=52 tune=28 loop_mode=loop_continuous loop_start=34498 loop_end=82466
+<region> sample=samples/mf-sulC-F3.flac pitch_keycenter=53 lokey=53 hikey=53 tune=21 loop_mode=loop_continuous loop_start=41260 loop_end=89081
+<region> sample=samples/ff-sulC-Fs3.flac pitch_keycenter=54 lokey=54 hikey=54 tune=14 loop_mode=loop_continuous loop_start=23392 loop_end=93491
+<region> sample=samples/mf-sulG-G3.flac pitch_keycenter=55 lokey=55 hikey=55 tune=2 loop_mode=loop_continuous loop_start=53748 loop_end=67031
+<region> sample=samples/mf-sulG-Gs3.flac pitch_keycenter=56 lokey=56 hikey=56 tune=4 loop_mode=loop_continuous loop_start=32249 loop_end=64826
+<region> sample=samples/mf-sulG-A3.flac pitch_keycenter=57 lokey=57 hikey=57 tune=13 loop_mode=loop_continuous loop_start=32243 loop_end=73646
+<region> sample=samples/mf-sulG-As3.flac pitch_keycenter=58 lokey=58 hikey=58 tune=1 loop_mode=loop_continuous loop_start=34675 loop_end=78056
+<region> sample=samples/mf-sulG-B3.flac pitch_keycenter=59 lokey=59 hikey=59 tune=13 loop_mode=loop_continuous loop_start=34683 loop_end=80261
+<region> sample=samples/mf-sulG-C4.flac pitch_keycenter=60 lokey=60 hikey=60 tune=5 loop_mode=loop_continuous loop_start=38939 loop_end=82466
+<region> sample=samples/mf-sulG-Cs4.flac pitch_keycenter=61 lokey=61 hikey=61 tune=-16 loop_mode=loop_continuous loop_start=44883 loop_end=91286
+<region> sample=samples/mf-sulD-D4.flac pitch_keycenter=62 lokey=62 hikey=62 tune=-2 loop_mode=loop_continuous loop_start=32490 loop_end=82466
+<region> sample=samples/mf-sulD-Ds4.flac pitch_keycenter=63 lokey=63 hikey=63 tune=10 loop_mode=loop_continuous loop_start=32332 loop_end=89081
+<region> sample=samples/mf-sulD-E4.flac pitch_keycenter=64 lokey=64 hikey=64 loop_mode=loop_continuous loop_start=43521 loop_end=91286
+<region> sample=samples/mf-sulD-F4.flac pitch_keycenter=65 lokey=65 hikey=65 tune=9 loop_mode=loop_continuous loop_start=38891 loop_end=91286
+<region> sample=samples/mf-sulG-Fs4.flac pitch_keycenter=66 lokey=66 hikey=66 tune=19 loop_mode=loop_continuous loop_start=32375 loop_end=82466
+<region> sample=samples/mf-sulD-G4.flac pitch_keycenter=67 lokey=67 hikey=67 tune=4 loop_mode=loop_continuous loop_start=72678 loop_end=86876
+<region> sample=samples/mf-sulD-Gs4.flac pitch_keycenter=68 lokey=68 hikey=68 tune=8 loop_mode=loop_continuous loop_start=56645 loop_end=95696
+<region> sample=samples/mf-sulD-A4.flac pitch_keycenter=69 lokey=69 hikey=69 tune=6 loop_mode=loop_continuous loop_start=36794 loop_end=104516
+<region> sample=samples/mf-sulD-As4.flac pitch_keycenter=70 lokey=70 hikey=70 tune=-2 loop_mode=loop_continuous loop_start=36626 loop_end=93491
+<region> sample=samples/mf-sulD-B4.flac pitch_keycenter=71 lokey=71 hikey=71 tune=-20 loop_mode=loop_continuous loop_start=34571 loop_end=93491
+<region> sample=samples/mf-sulG-C5.flac pitch_keycenter=72 lokey=72 hikey=72 tune=-1 loop_mode=loop_continuous loop_start=38833 loop_end=78056
+<region> sample=samples/mf-sulG-Cs5.flac pitch_keycenter=73 lokey=73 hikey=73 tune=19 loop_mode=loop_continuous loop_start=28574 loop_end=82466
+<region> sample=samples/ff-sulD-D5.flac pitch_keycenter=74 lokey=74 hikey=74 tune=-21 loop_mode=loop_continuous loop_start=65690 loop_end=80261
+<region> sample=samples/mf-sulG-Ds5.flac pitch_keycenter=75 lokey=75 hikey=75 tune=23 loop_mode=loop_continuous loop_start=72919 loop_end=100106
+<region> sample=samples/mf-sulG-E5.flac pitch_keycenter=76 lokey=76 hikey=76 tune=8 loop_mode=loop_continuous loop_start=30365 loop_end=89081
+<region> sample=samples/ff-sulD-F5.flac pitch_keycenter=77 lokey=77 hikey=77 tune=21 loop_mode=loop_continuous loop_start=69135 loop_end=82466
+<region> sample=samples/mf-sulG-Fs5.flac pitch_keycenter=78 lokey=78 hikey=78 tune=15 loop_mode=loop_continuous loop_start=74416 loop_end=89081
+<region> sample=samples/mf-sulG-G5.flac pitch_keycenter=79 lokey=79 hikey=79 tune=32 loop_mode=loop_continuous loop_start=37294 loop_end=95696
+<region> sample=samples/pp-sulD-Gs5.flac pitch_keycenter=80 lokey=80 hikey=80 tune=19 loop_mode=loop_continuous loop_start=44848 loop_end=84671
+<region> sample=samples/ff-sulD-A5.flac pitch_keycenter=81 lokey=81 hikey=81 tune=-20 loop_mode=loop_continuous loop_start=71193 loop_end=86876
+<region> sample=samples/ff-sulD-As5.flac pitch_keycenter=82 lokey=82 hikey=82 tune=-11 loop_mode=loop_continuous loop_start=41489 loop_end=80261
+<region> sample=samples/ff-sulD-B5.flac pitch_keycenter=83 lokey=83 hikey=83 tune=-20 loop_mode=loop_continuous loop_start=69084 loop_end=82466
+<region> sample=samples/mf-sulD-C6.flac pitch_keycenter=84 lokey=84 hikey=84 tune=6 loop_mode=loop_continuous loop_start=31396 loop_end=84671
+<region> sample=samples/mf-sulD-Cs6.flac pitch_keycenter=85 lokey=85 hikey=85 tune=-15 loop_mode=loop_continuous loop_start=42346 loop_end=100106
+<region> sample=samples/mf-sulD-D6.flac pitch_keycenter=86 lokey=86 hikey=86 tune=10 loop_mode=loop_continuous loop_start=53853 loop_end=95696
+<group> lovel=97 hivel=127
+<region> sample=samples/ff-sulC-C3.flac pitch_keycenter=48 lokey=48 hikey=48 tune=4 loop_mode=loop_continuous loop_start=32666 loop_end=91286
+<region> sample=samples/ff-sulC-Cs3.flac pitch_keycenter=49 lokey=49 hikey=49 loop_mode=loop_continuous loop_start=26673 loop_end=93491
+<region> sample=samples/ff-sulC-D3.flac pitch_keycenter=50 lokey=50 hikey=50 tune=19 loop_mode=loop_continuous loop_start=30094 loop_end=84671
+<region> sample=samples/ff-sulC-Ds3.flac pitch_keycenter=51 lokey=51 hikey=51 tune=19 loop_mode=loop_continuous loop_start=36474 loop_end=75851
+<region> sample=samples/ff-sulC-E3.flac pitch_keycenter=52 lokey=52 hikey=52 tune=25 loop_mode=loop_continuous loop_start=65830 loop_end=86876
+<region> sample=samples/ff-sulC-F3.flac pitch_keycenter=53 lokey=53 hikey=53 tune=19 loop_mode=loop_continuous loop_start=40235 loop_end=95696
+<region> sample=samples/ff-sulC-Fs3.flac pitch_keycenter=54 lokey=54 hikey=54 tune=14 loop_mode=loop_continuous loop_start=23392 loop_end=93491
+<region> sample=samples/ff-sulG-G3.flac pitch_keycenter=55 lokey=55 hikey=55 loop_mode=loop_continuous loop_start=36896 loop_end=80261
+<region> sample=samples/ff-sulG-Gs3.flac pitch_keycenter=56 lokey=56 hikey=56 tune=2 loop_mode=loop_continuous loop_start=27910 loop_end=89081
+<region> sample=samples/ff-sulG-A3.flac pitch_keycenter=57 lokey=57 hikey=57 loop_mode=loop_continuous loop_start=30253 loop_end=95696
+<region> sample=samples/ff-sulG-As3.flac pitch_keycenter=58 lokey=58 hikey=58 tune=8 loop_mode=loop_continuous loop_start=33081 loop_end=97901
+<region> sample=samples/ff-sulG-B3.flac pitch_keycenter=59 lokey=59 hikey=59 tune=12 loop_mode=loop_continuous loop_start=33308 loop_end=93491
+<region> sample=samples/ff-sulG-C4.flac pitch_keycenter=60 lokey=60 hikey=60 tune=-16 loop_mode=loop_continuous loop_start=25884 loop_end=93491
+<region> sample=samples/ff-sulG-Cs4.flac pitch_keycenter=61 lokey=61 hikey=61 tune=-16 loop_mode=loop_continuous loop_start=32281 loop_end=84671
+<region> sample=samples/ff-sulD-D4.flac pitch_keycenter=62 lokey=62 hikey=62 loop_mode=loop_continuous loop_start=35544 loop_end=102311
+<region> sample=samples/ff-sulD-Ds4.flac pitch_keycenter=63 lokey=63 hikey=63 tune=10 loop_mode=loop_continuous loop_start=35899 loop_end=95696
+<region> sample=samples/ff-sulD-E4.flac pitch_keycenter=64 lokey=64 hikey=64 tune=5 loop_mode=loop_continuous loop_start=86817 loop_end=100106
+<region> sample=samples/ff-sulD-F4.flac pitch_keycenter=65 lokey=65 hikey=65 tune=5 loop_mode=loop_continuous loop_start=69423 loop_end=100106
+<region> sample=samples/ff-sulD-Fs4.flac pitch_keycenter=66 lokey=66 hikey=66 tune=-9 loop_mode=loop_continuous loop_start=88918 loop_end=102311
+<region> sample=samples/ff-sulD-G4.flac pitch_keycenter=67 lokey=67 hikey=67 tune=-5 loop_mode=loop_continuous loop_start=66911 loop_end=89081
+<region> sample=samples/ff-sulD-Gs4.flac pitch_keycenter=68 lokey=68 hikey=68 tune=-19 loop_mode=loop_continuous loop_start=37227 loop_end=113336
+<region> sample=samples/ff-sulD-A4.flac pitch_keycenter=69 lokey=69 hikey=69 tune=-5 loop_mode=loop_continuous loop_start=57686 loop_end=91286
+<region> sample=samples/ff-sulD-As4.flac pitch_keycenter=70 lokey=70 hikey=70 tune=-6 loop_mode=loop_continuous loop_start=56759 loop_end=108926
+<region> sample=samples/ff-sulD-B4.flac pitch_keycenter=71 lokey=71 hikey=71 tune=-13 loop_mode=loop_continuous loop_start=45527 loop_end=95696
+<region> sample=samples/ff-sulD-C5.flac pitch_keycenter=72 lokey=72 hikey=72 tune=-16 loop_mode=loop_continuous loop_start=37007 loop_end=89081
+<region> sample=samples/ff-sulD-Cs5.flac pitch_keycenter=73 lokey=73 hikey=73 tune=-12 loop_mode=loop_continuous loop_start=41074 loop_end=93491
+<region> sample=samples/ff-sulD-D5.flac pitch_keycenter=74 lokey=74 hikey=74 tune=-21 loop_mode=loop_continuous loop_start=65690 loop_end=80261
+<region> sample=samples/ff-sulD-Ds5.flac pitch_keycenter=75 lokey=75 hikey=75 loop_mode=loop_continuous loop_start=55255 loop_end=84671
+<region> sample=samples/ff-sulD-E5.flac pitch_keycenter=76 lokey=76 hikey=76 tune=20 loop_mode=loop_continuous loop_start=61885 loop_end=78056
+<region> sample=samples/ff-sulD-F5.flac pitch_keycenter=77 lokey=77 hikey=77 tune=21 loop_mode=loop_continuous loop_start=69135 loop_end=82466
+<region> sample=samples/ff-sulD-Fs5.flac pitch_keycenter=78 lokey=78 hikey=78 tune=11 loop_mode=loop_continuous loop_start=49794 loop_end=89081
+<region> sample=samples/ff-sulD-G5.flac pitch_keycenter=79 lokey=79 hikey=79 tune=-9 loop_mode=loop_continuous loop_start=51221 loop_end=82466
+<region> sample=samples/pp-sulD-Gs5.flac pitch_keycenter=80 lokey=80 hikey=80 tune=19 loop_mode=loop_continuous loop_start=44848 loop_end=84671
+<region> sample=samples/ff-sulD-A5.flac pitch_keycenter=81 lokey=81 hikey=81 tune=-20 loop_mode=loop_continuous loop_start=71193 loop_end=86876
+<region> sample=samples/ff-sulD-As5.flac pitch_keycenter=82 lokey=82 hikey=82 tune=-11 loop_mode=loop_continuous loop_start=41489 loop_end=80261
+<region> sample=samples/ff-sulD-B5.flac pitch_keycenter=83 lokey=83 hikey=83 tune=-20 loop_mode=loop_continuous loop_start=69084 loop_end=82466
+<region> sample=samples/ff-sulD-C6.flac pitch_keycenter=84 lokey=84 hikey=84 tune=-6 loop_mode=loop_continuous loop_start=66723 loop_end=95696
+<region> sample=samples/mf-sulD-Cs6.flac pitch_keycenter=85 lokey=85 hikey=85 tune=-15 loop_mode=loop_continuous loop_start=42346 loop_end=100106
+<region> sample=samples/ff-sulD-D6.flac pitch_keycenter=86 lokey=86 hikey=86 tune=-12 loop_mode=loop_continuous loop_start=52787 loop_end=82466
