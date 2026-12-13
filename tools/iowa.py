@@ -251,6 +251,7 @@ def winds(src, out, only=None):
                 text.append('<group>\n')
             for k in sorted(notes):
                 rel, tune, lp = notes[k]
+                if perc: tune = 0  # inharmonic: the detector locks on a partial, keep the recorded pitch
                 text.append(region(rel, k, sp[k][0], sp[k][1], tune, lp))
             summary[oid] = (min(notes), max(notes), len(notes))
         open(os.path.join(out, oid, oid + '.sfz'), 'w').write(''.join(text))

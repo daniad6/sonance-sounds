@@ -15,19 +15,19 @@ loop_mode=one_shot ampeg_release=2
 <region> sample=samples/Gb6.flac pitch_keycenter=90 lokey=90 hikey=90
 <region> sample=samples/G6.flac pitch_keycenter=91 lokey=91 hikey=91
 <region> sample=samples/Ab6.flac pitch_keycenter=92 lokey=92 hikey=92
-<region> sample=samples/A6.flac pitch_keycenter=93 lokey=93 hikey=93 tune=-44
+<region> sample=samples/A6.flac pitch_keycenter=93 lokey=93 hikey=93
 <region> sample=samples/Bb6.flac pitch_keycenter=94 lokey=94 hikey=94
 <region> sample=samples/B6.flac pitch_keycenter=95 lokey=95 hikey=95
-<region> sample=samples/C7.flac pitch_keycenter=96 lokey=96 hikey=96 tune=-33
-<region> sample=samples/Db7.flac pitch_keycenter=97 lokey=97 hikey=97 tune=-53
-<region> sample=samples/D7.flac pitch_keycenter=98 lokey=98 hikey=98 tune=-45
-<region> sample=samples/Eb7.flac pitch_keycenter=99 lokey=99 hikey=99 tune=-38
-<region> sample=samples/E7.flac pitch_keycenter=100 lokey=100 hikey=100 tune=-4
-<region> sample=samples/F7.flac pitch_keycenter=101 lokey=101 hikey=101 tune=-1
-<region> sample=samples/Gb7.flac pitch_keycenter=102 lokey=102 hikey=102 tune=3
-<region> sample=samples/G7.flac pitch_keycenter=103 lokey=103 hikey=103 tune=8
-<region> sample=samples/Ab7.flac pitch_keycenter=104 lokey=104 hikey=104 tune=23
-<region> sample=samples/A7.flac pitch_keycenter=105 lokey=105 hikey=105 tune=-14
-<region> sample=samples/Bb7.flac pitch_keycenter=106 lokey=106 hikey=106 tune=28
-<region> sample=samples/B7.flac pitch_keycenter=107 lokey=107 hikey=107 tune=-16
-<region> sample=samples/C8.flac pitch_keycenter=108 lokey=108 hikey=108 tune=-31
+<region> sample=samples/C7.flac pitch_keycenter=96 lokey=96 hikey=96
+<region> sample=samples/Db7.flac pitch_keycenter=97 lokey=97 hikey=97
+<region> sample=samples/D7.flac pitch_keycenter=98 lokey=98 hikey=98
+<region> sample=samples/Eb7.flac pitch_keycenter=99 lokey=99 hikey=99
+<region> sample=samples/E7.flac pitch_keycenter=100 lokey=100 hikey=100
+<region> sample=samples/F7.flac pitch_keycenter=101 lokey=101 hikey=101
+<region> sample=samples/Gb7.flac pitch_keycenter=102 lokey=102 hikey=102
+<region> sample=samples/G7.flac pitch_keycenter=103 lokey=103 hikey=103
+<region> sample=samples/Ab7.flac pitch_keycenter=104 lokey=104 hikey=104
+<region> sample=samples/A7.flac pitch_keycenter=105 lokey=105 hikey=105
+<region> sample=samples/Bb7.flac pitch_keycenter=106 lokey=106 hikey=106
+<region> sample=samples/B7.flac pitch_keycenter=107 lokey=107 hikey=107
+<region> sample=samples/C8.flac pitch_keycenter=108 lokey=108 hikey=108
